@@ -304,7 +304,7 @@ export default function AdminConsole() {
               value={newAdminEmail}
               onChange={(e) => setNewAdminEmail(e.target.value)}
               placeholder="partner@gmail.com"
-              className="flex-1 min-w-[240px] px-3.5 py-2.5 rounded-xl bg-[#0B0E14] border border-slate-700 text-xs text-white focus:outline-none focus:border-cyan-400"
+              className="px-3 py-1.5 rounded-lg bg-rose-500/10 text-rose-400 hover:bg-rose-500/20 text-xs font-semibold flex items-center gap-1"
             />
             <button
               type="submit"
